@@ -1,0 +1,16 @@
+{
+  "name": "its-algebra-linear",
+  "version": "1.0.0",
+  "description": "Sistema Tutor Inteligente para Álgebra Linear — MVP",
+  "private": true,
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "dev": "vercel dev",
+    "deploy": "vercel --prod"
+  },
+  "devDependencies": {
+    "vercel": "^35.0.0"
+  }
+}
